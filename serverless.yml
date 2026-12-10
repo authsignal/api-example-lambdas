@@ -13,7 +13,7 @@ provider:
       jwtAuthorizer:
         type: jwt
         identitySource: $request.header.authorization
-        issuerUrl: ${env:AUTHSIGNAL_CONNECT_URL}/${env:AUTHSIGNAL_TENANT}
+        issuerUrl: https://${env:AUTHSIGNAL_TENANT}.us.dev.authsignal.app
         audience:
           - ${env:AUTHSIGNAL_CLIENT}
 
